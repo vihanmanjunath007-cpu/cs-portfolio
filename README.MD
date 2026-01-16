@@ -97,7 +97,7 @@ ImmuVax focuses on **data integrity, real-world use cases, and clean system desi
 
 ## 📫 Contact
 - 📧 Email: vihanmanjunath007@gmail.com  
-- 💼 LinkedIn: https://linkedin.com/in/yourprofile  
+- 💼 LinkedIn: https://linkedin.com/in/vihan-manjunath
 - 📍 Melbourne, Australia  
 
 ---
