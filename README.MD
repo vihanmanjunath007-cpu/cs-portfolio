@@ -22,7 +22,7 @@ An AI-powered interview simulator that listens to spoken answers and delivers **
 - Structured scoring & improvement suggestions
 - Desktop-based interactive UI
 
-🔗 **Repository:** https://github.com/vihanmanjunath007-cpu/AI-Interview-Coach.git
+🔗 **Repository:** https://github.com/Vihan-M/AI-Interview-Coach.git
 
 **Why this matters:**  
 This project demonstrates applied AI, system design, prompt engineering, and real-time data processing — built to solve a real problem faced by students and job seekers.
@@ -40,7 +40,7 @@ A web-based platform for managing and viewing immunisation records in a **struct
 - Designed with data accuracy and usability in mind
 - Foundation for future healthcare integrations
 
-🔗 **Repository:** https://github.com/vihanmanjunath007-cpu/ImmuVax.git 
+🔗 **Repository:** https://github.com/Vihan-M/ImmuVax.git 
 
 **Why this matters:**  
 ImmuVax focuses on **data integrity, real-world use cases, and clean system design**, highlighting my interest in building software with social and practical impact.
