@@ -73,13 +73,13 @@ ImmuVax focuses on **data integrity, real-world use cases, and clean system desi
 
 ## 💼 Experience & Leadership
 
-**Founder & CEO – GenStorm Labs**  
+**Founder – GenStorm Labs**  
 - Founded and led a 12-member web development agency
 - Delivered digital solutions for small businesses
 - Managed client communication, delivery, and team leadership  
 🌐 https://www.genstormlabs.com
 
-**Events Assistant – Royal Historical Society of Victoria**  
+**Events Tech & AV Support – Royal Historical Society of Victoria**  
 - Managed live events, Zoom broadcasts, and AV systems
 - Hands-on experience with technical setups and logistics
 
